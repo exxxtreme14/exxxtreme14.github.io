@@ -1,111 +1,116 @@
-<!DOCTYPE html>
-<html lang="ko">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-    <title>Eunho Choi</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background: #f5f7fa;
-            color: #172b4d;
-            margin: 0;
-        }
-
-        header {
-            background: #14213d;
-            color: white;
-            padding: 70px 20px;
-        }
-
-        h1 {
-            font-size: 48px;
-        }
-
-        nav {
-            padding: 20px;
-            background: white;
-        }
-
-        nav a {
-            margin: 0 12px;
-            text-decoration: none;
-            color: #14213d;
-        }
-
-        section {
-            padding: 40px 20px;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eunho Choi</title>
+  <meta name="description" content="Eunho Choi, engineer at Hyundai Mobis working on robotics, instrument clusters and navigation systems.">
+  <link rel="canonical" href="https://eun-ho.com/">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f5f5f7; color: #1d1d1f; font: 16px/1.5 Inter, Arial, sans-serif }
+    main { width: min(890px, 90%); margin: 0 auto; padding: 68px 0 32px }
+    header { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 18px; margin-bottom: 36px }
+    h1 { margin: 0; font-size: clamp(30px, 5vw, 46px); letter-spacing: .135em; line-height: 1.15; text-transform: uppercase; text-shadow: 0 3px 5px #0001 }
+    a { text-decoration: none; color: inherit }
+    a:hover { color: #005fd4; text-decoration: underline; text-underline-offset: 4px }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #006ada; outline-offset: 5px }
+    nav { display: flex; gap: 18px; align-items: center; font-size: 13px; padding: 10px 0 10px 22px; border-left: 1px solid #d3d3d8 }
+    .intro { display: flex; align-items: center; gap: 32px; grid-column: 1/-1 }
+    img { border-radius: 50%; width: 128px; height: 128px; object-fit: cover }
+    p { margin: 0; color: #626269 }
+    strong { color: #1d1d1f; font-weight: 500 }
+    details { margin: 20px 0; scroll-margin-top: 20px }
+    summary { display: flex; align-items: center; gap: 8px; width: fit-content; cursor: pointer; list-style: none; color: #0066d8; font-weight: 700; font-size: 13px; letter-spacing: .085em; text-transform: uppercase; padding: 5px 0 }
+    summary::-webkit-details-marker { display: none }
+    summary::after { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(-45deg); opacity: .7 }
+    details[open] summary::after { transform: translateY(-2px) rotate(45deg) }
+    .card { background: white; padding: 22px 26px; border-radius: 18px; margin-top: 5px }
+    h2 { margin: 0; font-size: 16px }
+    p + h2 { margin-top: 12px }
+    .row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 6px; font-size: 15px }
+    .period { font-size: 12px; color: #65656b; white-space: nowrap; font-variant-numeric: tabular-nums }
+    .project { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px }
+    .project p { font-size: 14px }
+    .download { display: inline-flex; align-items: center; gap: 7px; color: #005fc9; font-size: 14px; font-weight: 600; padding: 8px 0 }
+    footer { display: flex; justify-content: space-between; color: #65656b; font-size: 12px; margin-top: 32px }
+    @media (max-width: 720px) {
+      main { padding-top: 42px; width: 88% }
+      header { display: flex; flex-direction: column; align-items: stretch; gap: 22px; margin-bottom: 24px }
+      .intro { flex-direction: column; gap: 20px }
+      nav { order: 1; justify-content: center; padding: 0; border: 0; flex-wrap: wrap; gap: 8px 16px }
+      nav a { padding: 6px 0 }
+      .card { padding: 18px }
+      .row { font-size: 14px; flex-wrap: wrap; gap: 2px 8px; margin-top: 10px }
+      .period { margin-left: auto }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      h1 { animation: appear .55s ease-out }
+      @keyframes appear { from { opacity: 0; transform: translateY(8px) } }
+    }
+  </style>
 </head>
-
 <body>
+  <main id="about">
     <header>
-        <h1>Eunho Choi</h1>
+      <h1>Eunho Choi</h1>
+      <nav aria-label="Profile">
+        <a href="#EDUCATION">Education</a>
+        <a href="#EXPERIENCE">Experience</a>
+        <a href="#SIDE_PROJECT">Projects</a>
+        <a href="https://github.com/exxxtreme14">GitHub ↗</a>
+      </nav>
+      <div class="intro">
+        <img src="profile.jpg" width="128" height="128" alt="Eunho Choi">
+        <p>I have been an engineer at <strong>Hyundai Mobis</strong> since 2004. I have developed automotive products such as navigation systems and instrument clusters, and I am currently working on <strong>robotics products</strong>.</p>
+      </div>
     </header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#EDUCATION">EDUCATION</a>
-        <a href="#EXPERIENCE">EXPERIENCE</a>
-    </nav>
+    <details open id="EDUCATION">
+      <summary>Education</summary>
+      <div class="card">
+        <h2>KAIST</h2>
+        <p>B.S. in Electrical Engineering</p>
+        <h2>Gyeongnam Science High School</h2>
+      </div>
+    </details>
 
-    <section id="about">
-        
-        <div style="display:flex;
-                    align-items:center;
-                    flex-wrap:wrap;
-                    gap:30px;">
-        
-            <img src="profile.jpg" alt="Eunho Choi"
-                 style="width:180px;
-                        height:220px;
-                        border-radius:12px;
-                        object-fit:cover;">
-        
-            <div style="flex:1; min-width:200px;">
-                <h2>About Me</h2>
-                <p>
-                    I have been an engineer at Hyundai Mobis
-                    since 2004. I have developed automotive
-                    products such as navigation systems and
-                    instrument clusters, and I am currently
-                    working on robotics products.
-                </p>
-            </div>
-        
+    <details open id="EXPERIENCE">
+      <summary>Experience</summary>
+      <div class="card">
+        <h2>Hyundai Mobis</h2>
+        <div class="row">Robotics <span class="period">2026 – Present</span></div>
+        <div class="row">Instrument Cluster <span class="period">2014 – 2026</span></div>
+        <div class="row">Navigation Systems <span class="period">2004 – 2014</span></div>
+      </div>
+    </details>
+
+    <details open id="SIDE_PROJECT">
+      <summary>Side Project</summary>
+      <div class="card project">
+        <div>
+          <h2><a href="https://github.com/exxxtreme14/MakeRobot/releases/download/v0.1/MakeRobot.apk">Make Robot</a></h2>
+          <p>An Android match-3 game built with AI · <a href="https://github.com/exxxtreme14/MakeRobot">Source ↗</a></p>
         </div>
-        
-    </section>
-
-    <section id="EDUCATION">
-        <h2>EDUCATION</h2>
-        <p>KAIST, B.S. in Electrical Engineering</p>
-        <p>Gyeongnam Science High School</p>
-    </section>
-
-    <section id="EXPERIENCE">
-        <h2>EXPERIENCE</h2>
-        <p>Robotics	2026 - Present</p>
-        <p>Instrument Cluster		2014 - 2026</p>
-        <p>Navigation Systems	2004 - 2014</p>
-    </section>
-
-    <section id="SIDE_PROJECT">
-        <h2>SIDE_PROJECT</h2>
-        <p>
-            Android Mobile Game Using AI :
-            <a href="https://github.com/exxxtreme14/MakeRobot/releases/download/v0.1/MakeRobot.apk">
-                Make Robot
-            </a>
-        </p>
-    </section>
-    
-    <footer>
-        <p>© 2026 Eunho Choi</p>
-    </footer>
+        <a class="download" href="https://github.com/exxxtreme14/MakeRobot/releases/download/v0.1/MakeRobot.apk">
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+          Download APK
+        </a>
+      </div>
+    </details>
+    <footer><span>© 2026 Eunho Choi</span><a href="#about">Back to top ↑</a></footer>
+  </main>
+  <script>
+    function expandTarget() {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    }
+    window.addEventListener('hashchange', expandTarget);
+    document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => { document.querySelector(link.hash).open = true; });
+    });
+    expandTarget();
+  </script>
 </body>
 </html>
